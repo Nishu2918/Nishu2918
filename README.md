@@ -1,247 +1,191 @@
 
 <div align="center">
 
-# NISHANTH H S
+<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:080F1E,100:1E40AF&text=NISHANTH%20H%20S&fontSize=48&fontColor=FFFFFF&stroke=60A5FA&strokeWidth=1&fontAlignY=45" width="100%" alt="Nishanth H S"/>
 
-`AI ENGINEER` &nbsp; `FULL-STACK DEVELOPER` &nbsp; `BUILDER`
+<h3>Associate AI Engineer @ Sash.AI</h3>
 
-**Build intelligently. Ship reliably.**
+<p>
+  <b>Think. Build. Deploy.</b>
+</p>
 
-<img src="https://img.shields.io/badge/Currently_building_at-Sash.AI-161B22?style=flat-square&labelColor=D29922" alt="Current role"/>
+<p>
+  Artificial Intelligence &nbsp; / &nbsp; Software Engineering &nbsp; / &nbsp; Cloud
+</p>
+
+<a href="https://www.linkedin.com/in/nishanth-hs/">
+  <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=60A5FA" alt="LinkedIn"/>
+</a>
+<a href="mailto:nishanthhs8@gmail.com">
+  <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=60A5FA" alt="Email"/>
+</a>
+<a href="https://github.com/Nishu2918">
+  <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/nishanth-hs/">
-<img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=D29922"/>
-</a>
-<a href="mailto:nishanthhs8@gmail.com">
-<img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=D29922"/>
-</a>
-<a href="https://github.com/Nishu2918">
-<img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=600&size=19&duration=3500&pause=1500&color=3B82F6&center=true&vCenter=true&width=650&lines=Building+intelligent+systems.;Engineering+scalable+software.;Turning+ideas+into+production." alt="Engineering focus"/>
 
 </div>
 
 ---
 
-```text
-nishanth@engineering:~$ whoami
+<div align="center">
 
-  Role       : Associate AI Engineer
-  Company    : Sash.AI
-  Focus      : Applied AI & Full-Stack Engineering
-  Location   : India
-  Philosophy : Design with purpose. Build for production.
-```
+<h2>Beyond the code.</h2>
 
-I build intelligent applications, scalable enterprise platforms
-and reliable cloud infrastructure.
+<p>
+I'm an Associate AI Engineer and Full-Stack Developer building intelligent products,<br/>
+engineering scalable systems and turning ideas into production-ready solutions.
+</p>
 
-My work bridges artificial intelligence and software engineering,
-transforming business requirements into production-ready solutions.
+<p>
+My work connects artificial intelligence, software engineering<br/>
+and cloud infrastructure to solve real-world business problems.
+</p>
 
----
+</div>
 
-## 01 — System Overview
+<br/>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" align="center" valign="top">
 
-### AI ENGINEERING
+<h3>Intelligence</h3>
 
-Intelligent systems that go beyond experimentation.
+<img src="https://skillicons.dev/icons?i=py&theme=dark" width="55"/>
 
-- LLM-powered applications
-- Agentic workflows
-- Retrieval-augmented generation
-- Intelligent automation
+<p>LLM Applications<br/>Agentic Workflows<br/>RAG Systems<br/>AI Automation</p>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" align="center" valign="top">
 
-### PRODUCT ENGINEERING
+<h3>Engineering</h3>
 
-Complete applications built for real-world use.
+<img src="https://skillicons.dev/icons?i=react&theme=dark" width="55"/>
 
-- Enterprise web platforms
-- Responsive user interfaces
-- Full-stack development
-- API integrations
+<p>Full-Stack Development<br/>REST APIs<br/>Enterprise Platforms<br/>System Architecture</p>
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" align="center" valign="top">
 
-### BACKEND SYSTEMS
+<h3>Infrastructure</h3>
 
-Reliable architecture behind modern applications.
+<img src="https://skillicons.dev/icons?i=docker&theme=dark" width="55"/>
 
-- REST API development
-- Multi-tenant architecture
-- Authentication and authorization
-- Database management
-
-</td>
-<td width="50%" valign="top">
-
-### CLOUD INFRASTRUCTURE
-
-Taking applications from development to production.
-
-- Docker containerization
-- Azure and GCP deployments
-- Linux and Nginx
-- Production maintenance
+<p>Cloud Engineering<br/>Containerization<br/>Production Deployments<br/>System Reliability</p>
 
 </td>
 </tr>
 </table>
 
----
-
-## 02 — Development Stack
+<br/>
 
 <div align="center">
 
-**CORE LANGUAGES**
+<h2>The technology behind my work</h2>
 
-<img src="https://skillicons.dev/icons?i=python,ts,js&theme=dark"/>
+<br/>
 
-<br/><br/>
-
-**APPLICATION ENGINEERING**
-
-<img src="https://skillicons.dev/icons?i=react,vue,fastapi,django,postgres,vite&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,ts,js,react,vue,html,css&theme=dark&perline=7" alt="Languages and frontend"/>
 
 <br/><br/>
 
-**INFRASTRUCTURE & TOOLS**
-
-<img src="https://skillicons.dev/icons?i=docker,azure,gcp,linux,nginx,git,github&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=fastapi,django,postgres,docker,azure,gcp,linux&theme=dark&perline=7" alt="Backend and cloud"/>
 
 <br/><br/>
 
-**ARTIFICIAL INTELLIGENCE**
+<img src="https://skillicons.dev/icons?i=nginx,git,github,vite,vscode,postman&theme=dark&perline=6" alt="Developer tools"/>
 
-<img src="https://img.shields.io/badge/LangChain-161B22?style=for-the-badge&logo=langchain&logoColor=D29922"/>
-<img src="https://img.shields.io/badge/LangGraph-161B22?style=for-the-badge&logo=langgraph&logoColor=D29922"/>
-<img src="https://img.shields.io/badge/n8n-161B22?style=for-the-badge&logo=n8n&logoColor=D29922"/>
-<img src="https://img.shields.io/badge/RAG-161B22?style=for-the-badge"/>
+<br/><br/>
+
+<img src="https://img.shields.io/badge/LangChain-0F172A?style=flat-square&logo=langchain&logoColor=60A5FA"/>
+<img src="https://img.shields.io/badge/LangGraph-0F172A?style=flat-square&logo=langgraph&logoColor=60A5FA"/>
+<img src="https://img.shields.io/badge/n8n-0F172A?style=flat-square&logo=n8n&logoColor=60A5FA"/>
+<img src="https://img.shields.io/badge/RAG-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/LLM_Engineering-0F172A?style=flat-square"/>
 
 </div>
 
+<br/>
+
 ---
 
-## 03 — Engineering Portfolio
+## What I'm building
 
-<details open>
-<summary><b>Enterprise AI & Legal Technology</b></summary>
-<br/>
+### 01 — Enterprise AI Systems
 
-AI-powered document intelligence, proofreading, drafting
-workflows and enterprise practice management systems.
-
-`Python` `LLMs` `FastAPI` `React` `PostgreSQL`
-
-</details>
-
-<details open>
-<summary><b>Enterprise Software & Automation</b></summary>
-<br/>
-
-Multi-tenant applications, business workflow automation,
-reporting dashboards and scalable enterprise platforms.
-
-`React` `TypeScript` `FastAPI` `PostgreSQL`
-
-</details>
-
-<details open>
-<summary><b>Conversational AI</b></summary>
-<br/>
-
-Intelligent assistants, agentic workflows, knowledge-based
-applications and AI-powered business solutions.
+AI-powered assistants, document intelligence, retrieval-augmented generation and multi-step agentic workflows designed for real business applications.
 
 `LangChain` `LangGraph` `Python` `n8n`
 
-</details>
+### 02 — Scalable Digital Products
 
-<details open>
-<summary><b>Cloud & Production Engineering</b></summary>
+End-to-end enterprise applications, multi-tenant platforms, business automation and responsive user interfaces.
+
+`React` `Vue.js` `TypeScript` `FastAPI` `PostgreSQL`
+
+### 03 — Production Infrastructure
+
+Cloud deployments, containerized services, database management, reverse proxy configuration and production maintenance.
+
+`Azure` `GCP` `Docker` `Linux` `Nginx`
+
 <br/>
 
-Containerized application deployments, reverse proxy
-configuration, database management and production reliability.
-
-`Docker` `Azure` `GCP` `Linux` `Nginx`
-
-</details>
-
 ---
-
-## 04 — Engineering Workflow
 
 <div align="center">
 
-```text
-    DESIGN ──────► DEVELOP ──────► DEPLOY
-       ▲                            │
-       │                            ▼
-    IMPROVE ◄───── ANALYZE ◄──── MONITOR
-```
+<h2>Engineering Activity</h2>
 
-**Continuous improvement. Reliable delivery.**
+<br/>
 
-</div>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Nishu2918&show_icons=true&hide_border=true&bg_color=080F1E&title_color=60A5FA&icon_color=60A5FA&text_color=CBD5E1&border_radius=12" alt="GitHub statistics"/>
 
----
-
-## 05 — GitHub Telemetry
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Nishu2918&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D29922&icon_color=D29922&text_color=8B949E&border_radius=8"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishu2918&layout=compact&hide_border=true&bg_color=0D1117&title_color=D29922&text_color=8B949E&border_radius=8"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nishu2918&layout=compact&hide_border=true&bg_color=080F1E&title_color=60A5FA&text_color=CBD5E1&border_radius=12" alt="Top languages"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nishu2918&bg_color=0D1117&color=8B949E&line=D29922&point=FFFFFF&area=true&area_color=D29922&hide_border=true&hide_title=true"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=Nishu2918&hide_border=true&background=080F1E&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF&border_radius=12" alt="Contribution streak"/>
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Nishu2918&hide_border=true&background=0D1117&ring=D29922&fire=D29922&currStreakLabel=D29922&sideLabels=8B949E&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nishu2918&bg_color=080F1E&color=94A3B8&line=3B82F6&point=FFFFFF&area=true&area_color=1E40AF&hide_border=true&radius=12&hide_title=true" alt="Contribution activity"/>
 
 </div>
+
+<br/>
 
 ---
 
 <div align="center">
 
-### GOOD ENGINEERING IS NEVER FINISHED.
+<h2>Always learning. Always building.</h2>
 
-Always learning. Always improving. Always building.
+<p>
+Good software is not just about writing code.<br/>
+It's about building something reliable, useful and meaningful.
+</p>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/nishanth-hs/">
-<img src="https://img.shields.io/badge/LET'S_CONNECT-161B22?style=for-the-badge&logo=linkedin&logoColor=D29922"/>
+  <img src="https://img.shields.io/badge/Let's_Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=60A5FA"/>
 </a>
 
 <a href="mailto:nishanthhs8@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT_ME-161B22?style=for-the-badge&logo=gmail&logoColor=D29922"/>
+  <img src="https://img.shields.io/badge/Get_in_Touch-0F172A?style=for-the-badge&logo=gmail&logoColor=60A5FA"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Nishu2918&style=flat-square&color=D29922&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=Nishu2918&style=flat-square&color=1E40AF&label=PROFILE+VIEWS"/>
 
 <br/><br/>
 
-<sub>● SYSTEM ONLINE — ALWAYS BUILDING</sub>
+<sub>DESIGNED WITH INTENT. BUILT WITH PURPOSE.</sub>
 
 </div>
